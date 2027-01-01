@@ -3,7 +3,9 @@
 This is a TensorFlow implementation of the model described in:
 
 Rachel Dong, Qi Xuan Khoo
-[paper info](./paper/DONG_RACHEL_paper.pdf).
+
+
+[paper info](./paper/DONG_RACHEL_paper.pdf)
 
 
 ## Contact
