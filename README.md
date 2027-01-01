@@ -4,7 +4,7 @@ This repo contains notebook to reproduce experimental results in the following p
 
 Rachel Dong, Qi Xuan Khoo
 
-[paper](./paper/DONG_RACHEL_paper.pdf)
+[paper(PDF)](./paper/DONG_RACHEL_paper.pdf)
 
 
 ## Contact
